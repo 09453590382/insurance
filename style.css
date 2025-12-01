@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #00b389;
+  }
+  
+  .container {
+    display: flex;
+    width: 90%;
+    max-width: 900px;
+    margin: 50px auto;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+  }
+  
+  .left {
+    background: #00b38F;
+    color: white;
+    flex: 0 0 30%;   
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+    text-align: center;
+    
+  }
+  
+  .right {
+    flex: 1;
+    padding: 40px;
+  }
+  
+  h2 {
+    margin-bottom: 5px;
+  }
+  
+  form {
+    margin-top: 20px;
+  }
+  
+  label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 500;
+  }
+  
+  input[type="text"],
+  input[type="password"] {
+    width: 95%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  .options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    margin-top: 10px;
+  }
+  
+  button {
+    width: 100%;
+    padding: 12px;
+    background: #0047FF;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  .google {
+    background: white;
+    border: 1px solid #ccc;
+    color: black;
+  }
+  
+  .or {
+    text-align: center;
+    margin: 10px 0;
+    color: gray;
+  }
+  
+  .signup {
+    margin-top: 20px;
+    font-size: 14px;
+  }
+  
+  .error {
+    color: red;
+    background: #ffe5e5;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+  }
+  

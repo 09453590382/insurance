@@ -1,0 +1,13 @@
+{
+    "name": "awrichcparages/testproj",
+    "description": "Insurrance",
+    "autoload": {
+        "psr-4": {
+            "Awrichcparages\\Testproj\\": "src/"
+        }
+    },
+    "require": {
+        "google/apiclient": "^2.18",
+        "phpmailer/phpmailer": "^6.9"
+    }
+}
